@@ -11,7 +11,7 @@
 
 ## Visão Geral
 
-O Monitor Busca Preços é uma ferramenta interna desenvolvida para a equipe de TI do Grupo Formosa. Permite visualizar em tempo real o estado de todos os terminais de consulta de preços da rede, organizados por setor, com atualização assíncrona em background — sem recarregar a página.
+O Monitor Busca Preços é uma ferramenta interna desenvolvida para a equipe de TI da filial AM do Grupo Formosa. Permite visualizar em tempo real o estado de todos os terminais de consulta de preços da rede, organizados por setor, com atualização assíncrona em background — sem recarregar a página.
 
 ---
 
